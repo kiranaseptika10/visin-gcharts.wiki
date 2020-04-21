@@ -30,7 +30,8 @@ Adapun Catatan Penting dalam membangun project visualisasi informasi.
        * Menyusun Problem statment data
          Setelah data row siap, tahap selanjutnya menyusun problem statement data. Pada tahap ini yang dilakukan adalah 
          membuat data tabel dalam format cross tabulation, kemudian menyusun cross tabulation berdasar problem statment 
-         yang ada. Pada tahap cross tabulatian ini memungkinkan terdapat algorithma pada data row.
+         yang ada. Pada tahap cross tabulatian ini memungkinkan terdapat algorithma pada data row. Algoritma ini terletak 
+         pada file app/controller/Visin.php.
        * Menentukan teknik Visualisasi
          Teknik visualisasi terdiri dari pie chart, bar chart, line chart atau gabungan antara bar dan line chart.
        * Menentukan Lay out
